@@ -1,0 +1,9 @@
+test_boundaries_and_overlap (test_audit.Controls.test_boundaries_and_overlap) ... ok
+test_empty (test_audit.Controls.test_empty) ... ok
+test_reject_mismatch (test_audit.Controls.test_reject_mismatch) ... ok
+test_seed_and_equivalence (test_audit.Controls.test_seed_and_equivalence) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.032s
+
+OK

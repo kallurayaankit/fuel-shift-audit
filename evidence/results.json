@@ -1,0 +1,58 @@
+{
+  "environment": "Linux x86_64 \u00b7 CPython 3.12.16 \u00b7 SQLite 3.55.0",
+  "rows": 100000,
+  "seed": 711,
+  "exceptions": 3029,
+  "controls": {
+    "Missing reading": 523,
+    "Outside tank capacity": 275,
+    "Variance over 50 L": 2506
+  },
+  "matched_pairs": 10,
+  "trials_ms": [
+    {
+      "baseline": 44.684043,
+      "batch": 11.84822
+    },
+    {
+      "batch": 11.262151,
+      "baseline": 45.361757
+    },
+    {
+      "baseline": 43.334764,
+      "batch": 10.651596
+    },
+    {
+      "batch": 9.982143,
+      "baseline": 45.674762
+    },
+    {
+      "baseline": 44.051516,
+      "batch": 9.839273
+    },
+    {
+      "batch": 10.102031,
+      "baseline": 46.945805
+    },
+    {
+      "baseline": 45.107881,
+      "batch": 10.691636
+    },
+    {
+      "batch": 10.056255,
+      "baseline": 44.68144
+    },
+    {
+      "baseline": 45.917371,
+      "batch": 10.102032
+    },
+    {
+      "batch": 9.845642,
+      "baseline": 45.45099
+    }
+  ],
+  "median_ms": {
+    "baseline": 45.234819,
+    "batch": 10.102031499999999
+  }
+}
